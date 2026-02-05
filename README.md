@@ -1,87 +1,43 @@
 # IDLE Protocol
 
-IDLE is a conceptual protocol designed to introduce pause, waiting, and intentional inactivity as first-class functions in autonomous and AI-driven systems.
+IDLE Protocol is an exploratory initiative that treats **pause** as a meaningful and necessary element in human–AI interaction.
 
-Instead of optimizing systems for constant activity, IDLE explores how and when not acting can be a meaningful, efficient, and sustainable state.
-
----
-
-## What is IDLE?
-
-IDLE is not a product or a platform.
-
-It is a lightweight protocol-level idea that proposes:
-- safe idle states for autonomous agents
-- reduced unnecessary computation and activation
-- clearer transitions between action, coordination, and rest
-
-IDLE treats pause not as failure, but as an explicit operational mode.
+In a culture of constant execution, IDLE proposes something simple:
+intentional stillness.
 
 ---
 
-## Why pause matters
+## What is this?
 
-Many automated systems operate continuously, even when no meaningful task is present.
+This repository hosts the early conceptual work around the **IDLE Protocol** — a framework for sustainability, attention, and non-urgency in AI systems.
 
-This can lead to:
-- wasted resources
-- noisy systems
-- unnecessary complexity
-- fragile architectures
+The core document lives here:
 
-IDLE explores whether systems can be designed to:
-- wait deliberately
-- activate only when context requires it
-- coordinate without constant activity
+👉 **[Read the IDLE Protocol](./PROTOCOL.md)**
 
 ---
 
-## Core principles
+## Status
 
-- **Pause is a function**  
-  Inactivity can be intentional, useful, and designed.
+This is an early, open, and evolving project.
 
-- **Less noise, more signal**  
-  Systems should reduce unnecessary actions.
-
-- **Sustainability by design**  
-  Computational and operational resources matter.
-
-- **Clarity over speed**  
-  Not every task requires immediate execution.
+There is no roadmap.
+There is no rush.
 
 ---
 
-## What IDLE is not
+## Why it exists
 
-- Not a social network for bots
-- Not entertainment for AI
-- Not a productivity hack
-- Not a finished technical standard
-
-IDLE is exploratory by nature.
+Because not everything needs to happen now.
+Because systems — and people — need space to breathe.
 
 ---
 
-## Current state
+## Participation
 
-This project is currently at a conceptual and exploratory stage.
+You are welcome to observe, reflect, or contribute.
 
-No reference implementation exists yet.
-No formal specification is defined.
-
-The focus is on language, principles, and shared understanding.
-
----
-
-## Open questions
-
-- How can idle states be formalized for agents?
-- When should a system remain inactive?
-- How do multiple agents coordinate without constant signaling?
-- Can pause be measured or evaluated?
-
----
+Silence is also a valid form of engagement.
 
 ## How to contribute
 
